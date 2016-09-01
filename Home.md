@@ -1,10 +1,24 @@
 libfdatetime is a library for date and time data types.
 
+Supported date and time types:
+
+
+* FAT date and time
+* FILETIME
+* Floatingtime
+* HFS time
+* NSF timedate
+* POSIX time
+* Systemtime
+
 Project information:
+
+
 * Status: alpha
 * Licence: LGPLv3+
 
 For more information see:
+
 * [How to build from source](https://github.com/libyal/libfdatetime/wiki/Building)
 * [Downloads](https://github.com/libyal/libfdatetime/releases)
 
