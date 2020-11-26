@@ -2,7 +2,6 @@ libfdatetime is a library for date and time data types.
 
 Supported date and time types:
 
-
 * FAT date and time
 * FILETIME
 * Floatingtime
@@ -12,7 +11,6 @@ Supported date and time types:
 * Systemtime
 
 Project information:
-
 
 * Status: alpha
 * Licence: LGPLv3+
